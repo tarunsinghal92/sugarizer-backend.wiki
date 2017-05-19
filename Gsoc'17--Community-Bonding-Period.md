@@ -1,8 +1,8 @@
 There has been a lot of excitement after getting the selection from Sugar Labs in Google Summer of Code 2017. I always wanted to contribute to open source projects and I definitely believe that this is going to be a great opportunity and learning experience for me. 
 
-Now I started talking about focus and importance of community bonding period. It is a great time to under your mentors, community as well as the code because it is really very necessary to lay out foundation properly before you can start building something on the top of it. During this period, our focus primarily consists of revising the proposal,  understanding the code base and brainstorming of what exactly we are going to make for the next 3 months. Now I will discuss a bit more about the things that I have been working on.  
+Now I will start talking about the focus and importance of community bonding period. It is a great time to understand your mentors, community as well as the codebase because it is really necessary to lay out foundation properly before you can start building something on the top of it. During this period, our focus primarily consists of revising the proposal,  understanding the code base and brainstorming of what exactly we are going to make for the next 3 months. Now I will discuss a bit more about the things that I have been working on during this period.  
 
-The overall discussion was the around redesign the current API for the sugarizer backend so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After some exchange of emails, we have finally decided the routes for the API. They look as follows:
+The overall discussion was the around redesign the current API for the sugarizer backend so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After some discussion and exchange of emails, we have finally decided the routes for the API. They look as follows:
 
 
 ### ACTIVITIES ROUTE
@@ -94,3 +94,5 @@ Next focus was coming out with a new folder structure for server directory. Here
             └── middleware
                  ├── presense.js
                  └── validate.js
+
+Finally, my focus is on understanding the unit testing tool `mocha` and recommend some modification. So far it has been a good experience and I hope it will remain the same in future too.
