@@ -7,31 +7,31 @@ The overall discussion was the around redesign the current API for the sugarizer
 
 ### ACTIVITIES ROUTE
  
-`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium`
-`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`
-`[GET]  /api/v1/activities/`
-`[GET]  /api/v1/activities?q=Abece`
-`[GET]  /api/v1/activities?favorite=true`
-`[GET]  /api/v1/activities?version=2`
-`[GET]  /api/v1/activities?name=Gears`
-`[GET]  /api/v1/activities?favorite=true&version=2` 
-`[GET]  /api/v1/activities?fields=id,name,icon`
-`[GET]  /api/v1/activities?fields=id,name,icon&sort=-name`
-`[GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name`
+`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium`<br>
+`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`<br>
+`[GET]  /api/v1/activities/`<br>
+`[GET]  /api/v1/activities?q=Abece`<br>
+`[GET]  /api/v1/activities?favorite=true`<br>
+`[GET]  /api/v1/activities?version=2`<br>
+`[GET]  /api/v1/activities?name=Gears`<br>
+`[GET]  /api/v1/activities?favorite=true&version=2` <br>
+`[GET]  /api/v1/activities?fields=id,name,icon`<br>
+`[GET]  /api/v1/activities?fields=id,name,icon&sort=-name`<br>
+`[GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name`<br>
 
 ### USERS ROUTES
 
-`[POST]  /login`
-`[POST]  /signup`
-`[GET]   /api/v1/users`
-`[GET]   /api/v1/users/:uid`
-`[POST]  /api/v1/users`
-`[PUT]   /api/v1/users/:uid`
-`[GET]   /api/v1/adminusers`
-`[GET]   /api/v1/adminusers/:uid`
-`[POST]  /api/v1/adminusers`
-`[PUT]   /api/v1/adminusers/:uid`
-`[GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20`
+`[POST]  /login`<br>
+`[POST]  /signup`<br>
+`[GET]   /api/v1/users`<br>
+`[GET]   /api/v1/users/:uid`<br>
+`[POST]  /api/v1/users`<br>
+`[PUT]   /api/v1/users/:uid`<br>
+`[GET]   /api/v1/adminusers`<br>
+`[GET]   /api/v1/adminusers/:uid`<br>
+`[POST]  /api/v1/adminusers`<br>
+`[PUT]   /api/v1/adminusers/:uid`<br>
+`[GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20`<br>
 
 ### JOURNAL ROUTE
 
