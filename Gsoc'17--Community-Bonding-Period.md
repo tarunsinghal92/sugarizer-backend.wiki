@@ -6,54 +6,31 @@ The overall discussion was the around redesign the current API for the sugarizer
 
 
 ### ACTIVITIES ROUTE
-
-// fetch activity with id = org.olpcfrance.Abecedarium<br>
-`[GET]  api/v1/activities/org.olpcfrance.Abecedarium`
-
-// fetch activity with id = org.olpcfrance.Abecedarium and fields= id,name,icon<br>
-`[GET]  api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`
-
-// fetch all activities<br>
-`[GET]  api/v1/activities/`
-
-// fetch all activities with filter q = Abece "[shows results with name tag having 'Abece']" <br>
-`[GET]  api/v1/activities?q=Abece`
-
-// fetch all activities which have favorite = true | version = 2 | name = Gears<br>
-`[GET]  api/v1/activities?favorite=true<br>
-[GET]  api/v1/activities?version=2<br>
-[GET]  api/v1/activities?name=Gears<br>
-[GET]  api/v1/activities?favorite=true&version=2`
-
-// fetch all activities with fields = id,name,icon<br>
-`[GET]  api/v1/activities?fields=id,name,icon`
-
-// fetch all activities with fields = id,name,icon and sort=name|index|id  (use - for descending order & only one at a time)<br>
-`[GET]  api/v1/activities?fields=id,name,icon&sort=-name`
-
-// fetch all activities with fields = id,name,icon and sort=name and favorite=true<br>
-`[GET]  api/v1/activities?fields=id,name,icon&favorite=true&sort=name`
-
+ 
+`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium`
+`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`
+`[GET]  /api/v1/activities/`
+`[GET]  /api/v1/activities?q=Abece`
+`[GET]  /api/v1/activities?favorite=true`
+`[GET]  /api/v1/activities?version=2`
+`[GET]  /api/v1/activities?name=Gears`
+`[GET]  /api/v1/activities?favorite=true&version=2` 
+`[GET]  /api/v1/activities?fields=id,name,icon`
+`[GET]  /api/v1/activities?fields=id,name,icon&sort=-name`
+`[GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name`
 
 ### USERS ROUTES
 
-// UNAUTHENTICATED ROUTES
-`[POST]  /login`<br>
-[POST]  /signup "<same as /api/v1/users but we need an unauthenticated version when a new user is creating his/er account>"`
-
-// AUTHENTICATED ROUTES - same as before<br>
-`[GET]    /api/v1/users<br>
-[GET]    /api/v1/users/:uid<br>
-[POST]   /api/v1/users<br>
-[PUT]    /api/v1/users/:uid`
-
-// new for admin users<br>
-`[GET]    /api/v1/adminusers<br>
-[GET]    /api/v1/adminusers/:uid<br>
-[POST]   /api/v1/adminusers<br>
-[PUT]    /api/v1/adminusers/:uid`
-
-// to get french users with the name having query tarun. <br>
+`[POST]  /login`
+`[POST]  /signup`
+`[GET]   /api/v1/users`
+`[GET]   /api/v1/users/:uid`
+`[POST]  /api/v1/users`
+`[PUT]   /api/v1/users/:uid`
+`[GET]   /api/v1/adminusers`
+`[GET]   /api/v1/adminusers/:uid`
+`[POST]  /api/v1/adminusers`
+`[PUT]   /api/v1/adminusers/:uid`
 `[GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20`
 
 ### JOURNAL ROUTE
