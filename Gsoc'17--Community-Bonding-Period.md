@@ -1,4 +1,4 @@
-There has been a lot of excitement after getting the selection from Sugar Labs in Google Summer of Code 2017. I always wanted to contribute to open source projects and I definitely believe that this is going to be a great opportunity and learning experience for me. 
+``There has been a lot of excitement after getting the selection from Sugar Labs in Google Summer of Code 2017. I always wanted to contribute to open source projects and I definitely believe that this is going to be a great opportunity and learning experience for me. 
 
 Now I started talking about focus and importance of community bonding period. It is a great time to under your mentors, community as well as the code because it is really very necessary to lay out foundation properly before you can start building something on the top of it. During this period, our focus primarily consists of revising the proposal,  understanding the code base and brainstorming of what exactly we are going to make for the next 3 months. Now I will discuss a bit more about the things that I have been working on.  
 
@@ -7,7 +7,7 @@ The overall discussion was the around redesign the current API for the sugarizer
 
 ### ACTIVITIES ROUTE
 
-// fetch activity with id = org.olpcfrance.Abecedarium
+// fetch activity with id = org.olpcfrance.Abecedarium<br>
 `[GET]  api/v1/activities/org.olpcfrance.Abecedarium`
 
 // fetch activity with id = org.olpcfrance.Abecedarium and fields= id,name,icon
