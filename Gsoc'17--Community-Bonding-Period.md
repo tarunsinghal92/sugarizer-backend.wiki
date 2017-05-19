@@ -4,6 +4,8 @@ Now I started talking about focus and importance of community bonding period. It
 
 The overall discussion was the around redesign the current API for the sugarizer backend so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After some exchange of emails, we have finally decided the routes for the API. They look as follows:
 
+`my function`
+
 `
 /**
  * ACTIVITIES ROUTE
