@@ -8,38 +8,34 @@ The overall discussion was the around redesign the current API for the sugarizer
 ### ACTIVITIES ROUTE
 
 // fetch activity with id = org.olpcfrance.Abecedarium
-`"[GET]"  api/v1/activities/org.olpcfrance.Abecedarium`
+`[GET]  api/v1/activities/org.olpcfrance.Abecedarium`
 
 // fetch activity with id = org.olpcfrance.Abecedarium and fields= id,name,icon
-"[GET]"  api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon
+`[GET]  api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`
 
 // fetch all activities
-"[GET]"  api/v1/activities/
+`[GET]  api/v1/activities/`
 
 // fetch all activities with filter q = Abece "[shows results with name tag having 'Abece']" NOT SURE THOUGH BUT CAN BE HELPFUL
-"[GET]"  api/v1/activities?q=Abece
+`[GET]  api/v1/activities?q=Abece`
 
 // fetch all activities which have favorite = true | version = 2 | name = Gears
-"[GET]"  api/v1/activities?favorite=true
-"[GET]"  api/v1/activities?version=2
-"[GET]"  api/v1/activities?name=Gears
-"[GET]"  api/v1/activities?favorite=true&version=2
+`[GET]  api/v1/activities?favorite=true
+[GET]  api/v1/activities?version=2
+[GET]  api/v1/activities?name=Gears
+[GET]  api/v1/activities?favorite=true&version=2`
 
 // fetch all activities with fields = id,name,icon
-"[GET]"  api/v1/activities?fields=id,name,icon
+`[GET]  api/v1/activities?fields=id,name,icon`
 
 // fetch all activities with fields = id,name,icon and sort=name|index|id  (use - for descending order & only one at a time)
-"[GET]"  api/v1/activities?fields=id,name,icon&sort=-name
+`[GET]  api/v1/activities?fields=id,name,icon&sort=-name`
 
 // fetch all activities with fields = id,name,icon and sort=name and favorite=true
-"[GET]"  api/v1/activities?fields=id,name,icon&favorite=true&sort=name
+`[GET]  api/v1/activities?fields=id,name,icon&favorite=true&sort=name`
 
 
-/**
-* USERS ROUTE
-*/
-
-// Users API
+### USERS ROUTES
 
 // UNAUTHENTICATED ROUTES
 "[POST]"  /login
