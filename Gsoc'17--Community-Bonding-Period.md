@@ -7,49 +7,49 @@ The overall discussion was the around redesign the current API for the sugarizer
 
 ### ACTIVITIES ROUTE
  
-`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium`<br>
-`[GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`<br>
-`[GET]  /api/v1/activities/`<br>
-`[GET]  /api/v1/activities?q=Abece`<br>
-`[GET]  /api/v1/activities?favorite=true`<br>
-`[GET]  /api/v1/activities?version=2`<br>
-`[GET]  /api/v1/activities?name=Gears`<br>
-`[GET]  /api/v1/activities?favorite=true&version=2` <br>
-`[GET]  /api/v1/activities?fields=id,name,icon`<br>
-`[GET]  /api/v1/activities?fields=id,name,icon&sort=-name`<br>
-`[GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name`<br>
+        [GET]  /api/v1/activities/org.olpcfrance.Abecedarium
+        [GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon
+        [GET]  /api/v1/activities/
+        [GET]  /api/v1/activities?q=Abece
+        [GET]  /api/v1/activities?favorite=true
+        [GET]  /api/v1/activities?version=2
+        [GET]  /api/v1/activities?name=Gears
+        [GET]  /api/v1/activities?favorite=true&version=2 
+        [GET]  /api/v1/activities?fields=id,name,icon
+        [GET]  /api/v1/activities?fields=id,name,icon&sort=-name
+        [GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name
 
 ### USERS ROUTES
 
-`[POST]  /login`<br>
-`[POST]  /signup`<br>
-`[GET]   /api/v1/users`<br>
-`[GET]   /api/v1/users/:uid`<br>
-`[POST]  /api/v1/users`<br>
-`[PUT]   /api/v1/users/:uid`<br>
-`[GET]   /api/v1/adminusers`<br>
-`[GET]   /api/v1/adminusers/:uid`<br>
-`[POST]  /api/v1/adminusers`<br>
-`[PUT]   /api/v1/adminusers/:uid`<br>
-`[GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20`<br>
+        [POST]  /login
+        [POST]  /signup
+        [GET]   /api/v1/users
+        [GET]   /api/v1/users/:uid
+        [POST]  /api/v1/users
+        [PUT]   /api/v1/users/:uid
+        [GET]   /api/v1/adminusers
+        [GET]   /api/v1/adminusers/:uid
+        [POST]  /api/v1/adminusers
+        [PUT]   /api/v1/adminusers/:uid
+        [GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20
 
 ### JOURNAL ROUTE
 
-`[GET]    api/v1/journal/shared`<br>
-`[GET]    api/v1/journal/:jid`<br>
-`[GET]    api/v1/journal/:jid?fields=metadata,text`<br>
-`[GET]    api/v1/journal/:jid?aid=:aid`<br>
-`[GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text`<br>
-`[GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp`<br>
-`[GET]    api/v1/journal/:jid?uid=:uid`<br>
-`[GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text`<br>
-`[GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text&page=3&limit=20`<br>
-`[GET]    api/v1/journal/:jid?uid=:uid&aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp`<br>
-`[GET]    api/v1/journal/:jid?oid=:oid`<br>
-`[POST]   api/v1/journal/:jid`<br>
-`[GET]    api/v1/journal/:jid?oid=:oid`<br>
-`[PUT]    api/v1/journal/:jid?oid=:oid`<br>
-`[DELETE] api/v1/journal/:jid?oid=:oid`<br>
+        [GET]    api/v1/journal/shared
+        [GET]    api/v1/journal/:jid
+        [GET]    api/v1/journal/:jid?fields=metadata,text
+        [GET]    api/v1/journal/:jid?aid=:aid
+        [GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text
+        [GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp
+        [GET]    api/v1/journal/:jid?uid=:uid
+        [GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text
+        [GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text&page=3&limit=20
+        [GET]    api/v1/journal/:jid?uid=:uid&aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp
+        [GET]    api/v1/journal/:jid?oid=:oid
+        [POST]   api/v1/journal/:jid
+        [GET]    api/v1/journal/:jid?oid=:oid
+        [PUT]    api/v1/journal/:jid?oid=:oid
+        [DELETE] api/v1/journal/:jid?oid=:oid
 
 Next focus was coming out with a new folder structure for server directory. Here is finalized structure looks like:
 
