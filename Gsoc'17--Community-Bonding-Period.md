@@ -20,9 +20,9 @@ The overall discussion was the around redesign the current API for the sugarizer
 `[GET]  api/v1/activities?q=Abece`
 
 // fetch all activities which have favorite = true | version = 2 | name = Gears<br>
-`[GET]  api/v1/activities?favorite=true
-[GET]  api/v1/activities?version=2
-[GET]  api/v1/activities?name=Gears
+`[GET]  api/v1/activities?favorite=true<br>
+[GET]  api/v1/activities?version=2<br>
+[GET]  api/v1/activities?name=Gears<br>
 [GET]  api/v1/activities?favorite=true&version=2`
 
 // fetch all activities with fields = id,name,icon<br>
@@ -38,28 +38,25 @@ The overall discussion was the around redesign the current API for the sugarizer
 ### USERS ROUTES
 
 // UNAUTHENTICATED ROUTES
-"[POST]"  /login
-"[POST]"  /signup "<same as /api/v1/users but we need an unauthenticated version when a new user is creating his/er account>"
+`[POST]  /login`<br>
+[POST]  /signup "<same as /api/v1/users but we need an unauthenticated version when a new user is creating his/er account>"`
 
-// AUTHENTICATED ROUTES
-// same as before
-"[GET]"    /api/v1/users
-"[GET]"    /api/v1/users/:uid
-"[POST]"   /api/v1/users
-"[PUT]"    /api/v1/users/:uid
+// AUTHENTICATED ROUTES - same as before<br>
+`[GET]    /api/v1/users<br>
+[GET]    /api/v1/users/:uid<br>
+[POST]   /api/v1/users<br>
+[PUT]    /api/v1/users/:uid`
 
-// new for admin users
-"[GET]"    /api/v1/adminusers
-"[GET]"    /api/v1/adminusers/:uid
-"[POST]"   /api/v1/adminusers
-"[PUT]"    /api/v1/adminusers/:uid
+// new for admin users<br>
+`[GET]    /api/v1/adminusers<br>
+[GET]    /api/v1/adminusers/:uid<br>
+[POST]   /api/v1/adminusers<br>
+[PUT]    /api/v1/adminusers/:uid`
 
-// to get french users with the name having query tarun. Would be helpful while making search panel in a dashboard.
-"[GET]"   /api/v1/users?q=tarun&language=fr&page=3&limit=20
+// to get french users with the name having query tarun. <br>
+`[GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20`
 
-/**
-* JOURNAL ROUTE
-*/
+### JOURNAL ROUTE
 
 // fetch shared journal id
 "[GET]"    api/v1/journal/shared
