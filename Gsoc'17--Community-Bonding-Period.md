@@ -35,42 +35,18 @@ The overall discussion was the around redesign the current API for the sugarizer
 
 ### JOURNAL ROUTE
 
-// fetch shared journal id
-"[GET]"    api/v1/journal/shared
-
-// by default only metadata would be there with link pagination "MAX 10 results per page"
-"[GET]"    api/v1/journal/:jid
-
-// to get other fields, add fields=metadata,text
-"[GET]"    api/v1/journal/:jid?fields=metadata,text
-
-// To get other fields, add fields=metadata,text & to limit results use page and limit field. At the same time, Link response header will have link relations which can be used for dashboard.
-// https://developer.github.com/v3/#paginationa
-"[GET]"    api/v1/journal/:jid?fields=metadata,text&page=3&limit=20
-
-//  To get all enteries of a activity with :aid in journal. "MAX 10 results per page"
-"[GET]"    api/v1/journal/:jid?aid=:aid
-
-//  To get all entries of an activity with :aid in the journal with text.
-"[GET]"    api/v1/journal/:jid?aid=:aid&fields=metadata,text
-
-//  To get all enteries of a activity with :aid in journal with text, pagination & sorting
-"[GET]"    api/v1/journal/:jid?aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp
-
-//  To get all enteries created by a user with id = :uid
-"[GET]"    api/v1/journal/:jid?uid=:uid
-
-//  To get other fields, add fields=metadata,text with or w/o pagination
-"[GET]"    api/v1/journal/:jid?uid=:uid&fields=metadata,text
-"[GET]"    api/v1/journal/:jid?uid=:uid&fields=metadata,text&page=3&limit=20
-
-//  To get all enteries in a activity with :aid created by a user with :uid in decreasing order of timestamp
-"[GET]"    api/v1/journal/:jid?uid=:uid&aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp
-
-// Other routes
-"[GET]"    api/v1/journal/:jid?oid=:oid
-"[POST]"   api/v1/journal/:jid
-"[GET]"    api/v1/journal/:jid?oid=:oid
-"[PUT]"    api/v1/journal/:jid?oid=:oid
-"[DELETE]" api/v1/journal/:jid?oid=:oid
-`
+`[GET]    api/v1/journal/shared`<br>
+`[GET]    api/v1/journal/:jid`<br>
+`[GET]    api/v1/journal/:jid?fields=metadata,text`<br>
+`[GET]    api/v1/journal/:jid?aid=:aid`<br>
+`[GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text`<br>
+`[GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp`<br>
+`[GET]    api/v1/journal/:jid?uid=:uid`<br>
+`[GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text`<br>
+`[GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text&page=3&limit=20`<br>
+`[GET]    api/v1/journal/:jid?uid=:uid&aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp`<br>
+`[GET]    api/v1/journal/:jid?oid=:oid`<br>
+`[POST]   api/v1/journal/:jid`<br>
+`[GET]    api/v1/journal/:jid?oid=:oid`<br>
+`[PUT]    api/v1/journal/:jid?oid=:oid`<br>
+`[DELETE] api/v1/journal/:jid?oid=:oid`<br>
