@@ -2,5 +2,5 @@
 
 I will be using Github wiki for writing weekly blogs for GSOC '17. 
 
-[Community Bonding Period](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Gsoc'17--Community-Bonding-Period)
+1. [Community Bonding Period](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Gsoc'17--Community-Bonding-Period)
 
