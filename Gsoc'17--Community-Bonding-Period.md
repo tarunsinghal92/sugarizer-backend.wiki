@@ -53,47 +53,44 @@ The overall discussion was the around redesign the current API for the sugarizer
 
 Next focus was coming out with a new folder structure for server directory. Here is finalized structure looks like:
 
-`
-├── sugarizer.js
-├── package.json
-├── apidoc.json
-├── env
-│   ├── test.ini
-│   └── sugarizer.ini
-├── docs
-│   ├── www
-│   ├── docfooter.md
-│   └── docheader.md
-├── public /* dashboard style files would be here */
-│   ├── images
-│   ├── javascripts
-│   └── stylesheets
-│       └── style.css
-└── app
-    ├── config
-    │    ├── settings.js
-    │    └── secret.js
-    ├── models /* changed from routes to models */
-    │    ├── auth.js
-    │    ├── journal.js
-    │    ├── activities.js
-    │    └── users.js
-    ├── test
-    │    ├── auth.js
-    │    ├── journal.js
-    │    ├── activities.js
-    │    └── users.js
-    ├── controller /* dashboard logic would be here */
-    │   ├── index.js
-    │   ├── journal.js
-    │   ├── activities.js
-    │   └── users.js
-    └── views /* dashboard html would be here */
-        ├── error.ejs
-        ├── index.ejs
-        └── layout.ejs
-    └── middleware
-         ├── presense.js
-         └── validate.js
-
-`
+        ├── sugarizer.js
+        ├── package.json
+        ├── apidoc.json
+        ├── env
+        │   ├── test.ini
+        │   └── sugarizer.ini
+        ├── docs
+        │   ├── www
+        │   ├── docfooter.md
+        │   └── docheader.md
+        ├── public /* dashboard style files would be here */
+        │   ├── images
+        │   ├── javascripts
+        │   └── stylesheets
+        │       └── style.css
+        └── app
+            ├── config
+            │    ├── settings.js
+            │    └── secret.js
+            ├── models /* changed from routes to models */
+            │    ├── auth.js
+            │    ├── journal.js
+            │    ├── activities.js
+            │    └── users.js
+            ├── test
+            │    ├── auth.js
+            │    ├── journal.js
+            │    ├── activities.js
+            │    └── users.js
+            ├── controller /* dashboard logic would be here */
+            │   ├── index.js
+            │   ├── journal.js
+            │   ├── activities.js
+            │   └── users.js
+            └── views /* dashboard html would be here */
+                ├── error.ejs
+                ├── index.ejs
+                └── layout.ejs
+            └── middleware
+                 ├── presense.js
+                 └── validate.js
