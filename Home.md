@@ -1,6 +1,6 @@
-## Welcome to the Sugarizer Backend Dashboard Blog!
+# Welcome to the Sugarizer Backend Dashboard Blog!
 
-We will be using Github wiki for writing weekly blogs for GSOC '17. Every page will define a separate blog and  will be in the format `<title>_<startday>_<endday>_<month>`. 
+I will be using Github wiki for writing weekly blogs for GSOC '17. 
 
-### Community Bonding & Getting Started (COMING SOON)
+1. [Community Bonding Period](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Gsoc'17--Community-Bonding-Period)
 
