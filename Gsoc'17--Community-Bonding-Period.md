@@ -5,7 +5,7 @@ Now I will start talking about the focus and importance of community bonding per
 The overall discussion was the around redesign the current API for the sugarizer backend so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After some discussion and exchange of emails, we have finally decided the routes for the API. They look as follows:
 
 
-### ACTIVITIES ROUTE
+### ACTIVITIES ROUTES
  
         [GET]  /api/v1/activities/org.olpcfrance.Abecedarium
         [GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon
@@ -33,7 +33,7 @@ The overall discussion was the around redesign the current API for the sugarizer
         [PUT]   /api/v1/adminusers/:uid
         [GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20
 
-### JOURNAL ROUTE
+### JOURNAL ROUTES
 
         [GET]    api/v1/journal/shared
         [GET]    api/v1/journal/:jid
