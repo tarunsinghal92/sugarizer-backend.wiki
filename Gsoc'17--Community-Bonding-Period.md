@@ -1,4 +1,4 @@
-``There has been a lot of excitement after getting the selection from Sugar Labs in Google Summer of Code 2017. I always wanted to contribute to open source projects and I definitely believe that this is going to be a great opportunity and learning experience for me. 
+There has been a lot of excitement after getting the selection from Sugar Labs in Google Summer of Code 2017. I always wanted to contribute to open source projects and I definitely believe that this is going to be a great opportunity and learning experience for me. 
 
 Now I started talking about focus and importance of community bonding period. It is a great time to under your mentors, community as well as the code because it is really very necessary to lay out foundation properly before you can start building something on the top of it. During this period, our focus primarily consists of revising the proposal,  understanding the code base and brainstorming of what exactly we are going to make for the next 3 months. Now I will discuss a bit more about the things that I have been working on.  
 
@@ -10,28 +10,28 @@ The overall discussion was the around redesign the current API for the sugarizer
 // fetch activity with id = org.olpcfrance.Abecedarium<br>
 `[GET]  api/v1/activities/org.olpcfrance.Abecedarium`
 
-// fetch activity with id = org.olpcfrance.Abecedarium and fields= id,name,icon
+// fetch activity with id = org.olpcfrance.Abecedarium and fields= id,name,icon<br>
 `[GET]  api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon`
 
-// fetch all activities
+// fetch all activities<br>
 `[GET]  api/v1/activities/`
 
-// fetch all activities with filter q = Abece "[shows results with name tag having 'Abece']" NOT SURE THOUGH BUT CAN BE HELPFUL
+// fetch all activities with filter q = Abece "[shows results with name tag having 'Abece']" <br>
 `[GET]  api/v1/activities?q=Abece`
 
-// fetch all activities which have favorite = true | version = 2 | name = Gears
+// fetch all activities which have favorite = true | version = 2 | name = Gears<br>
 `[GET]  api/v1/activities?favorite=true
 [GET]  api/v1/activities?version=2
 [GET]  api/v1/activities?name=Gears
 [GET]  api/v1/activities?favorite=true&version=2`
 
-// fetch all activities with fields = id,name,icon
+// fetch all activities with fields = id,name,icon<br>
 `[GET]  api/v1/activities?fields=id,name,icon`
 
-// fetch all activities with fields = id,name,icon and sort=name|index|id  (use - for descending order & only one at a time)
+// fetch all activities with fields = id,name,icon and sort=name|index|id  (use - for descending order & only one at a time)<br>
 `[GET]  api/v1/activities?fields=id,name,icon&sort=-name`
 
-// fetch all activities with fields = id,name,icon and sort=name and favorite=true
+// fetch all activities with fields = id,name,icon and sort=name and favorite=true<br>
 `[GET]  api/v1/activities?fields=id,name,icon&favorite=true&sort=name`
 
 
