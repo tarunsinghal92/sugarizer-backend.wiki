@@ -26,6 +26,7 @@ The primary focus of the previous week was to come up with the list of events wh
  10. **timestamp**   : timestamp
 
 ### Routes
+
 	"[POST]"   /api/v1/stats
 	/**
 	Multiple enteries can be handled in the post request
@@ -69,6 +70,10 @@ The primary focus of the previous week was to come up with the list of events wh
 
 	//to get all unique users with ip which can be used to plot users over the world map
 	"[GET]"    /api/v1/stats?fields=uid,ip&unique=true
+
+###Events List
+
+![](http://i.imgur.com/EFsVwD0.png)
 
 This strikes to the end of Community Bonding Period and beginning of the code period. 
 
