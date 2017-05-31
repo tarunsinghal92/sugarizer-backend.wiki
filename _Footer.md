@@ -1,1 +1,0 @@
-Sugarlabs - GSOC 2017
