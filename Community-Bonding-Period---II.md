@@ -19,7 +19,7 @@ The primary focus of the previous week was to come up with the list of events wh
  3. **user_ip**      : ip address
  4. **client_type**  : web | mobile
  5. **source** 	     : where event is being performed. It is "sugarizer" as default and "activityID" when tracking is performed inside an activity.
- 6. **event_object** : location inside source where event is taking place 
+ 6. **event_object** : parts of pages that we want visitors to interact with
  7. **event_action** : type  of event 
  8. **event_label**  : used to identify specific activity
  9. **event_value**  : data assiciated with event
