@@ -71,7 +71,7 @@ The primary focus of the previous week was to come up with the list of events wh
 	//to get all unique users with ip which can be used to plot users over the world map
 	"[GET]"    /api/v1/stats?fields=uid,ip&unique=true
 
-###Events List
+### Events List
 
 ![](http://i.imgur.com/EFsVwD0.png)
 
