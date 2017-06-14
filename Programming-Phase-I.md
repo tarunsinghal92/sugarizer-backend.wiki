@@ -55,9 +55,9 @@ it('it should return all fields', (done) => {
 });
 ```
 
-The most important update in the API was the introduction of **pagination** to limit large results. Following screenshot gives us a glimpse of the response with pagination.![](https://i.imgur.com/00tvW6Q.png)
+The most important update in the API was the introduction of **pagination** to limit large results. Following screenshot gives us a glimpse of the response with pagination.
 
-```js
+```json
 {
     "users": [
         {
