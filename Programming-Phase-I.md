@@ -55,7 +55,7 @@ it('it should return all fields', (done) => {
 });
 ```
 
-The most important update in the API was the introduction of **pagination** to limit large results. Following call (/api/v1/users?offset=10&limit=2) gives us a glimpse of the response with pagination. 
+The most important update in the API was the introduction of **pagination** to limit large results. Following call (`/api/v1/users?offset=10&limit=2`) gives us a glimpse of the response with pagination. 
 
 ```json
 {
