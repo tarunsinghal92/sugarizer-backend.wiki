@@ -57,5 +57,47 @@ it('it should return all fields', (done) => {
 
 The most important update in the API was the introduction of **pagination** to limit large results. Following screenshot gives us a glimpse of the response with pagination.![](https://i.imgur.com/00tvW6Q.png)
 
+```js
+{
+    "users": [
+        {
+            "_id": "5940355ad9f05af46bc2f418",
+            "name": "tasa1d121",
+            "color": {
+                "stroke": "#FF0000",
+                "fill": "#0000FF"
+            },
+            "role": "student",
+            "password": "pass",
+            "language": "fr",
+            "timestamp": 1497380186442,
+            "private_journal": "5940355ad9f05af46bc2f417",
+            "shared_journal": "58c8ac3a28a2aa0153f58e0d"
+        },
+        {
+            "_id": "59403558d9f05af46bc2f416",
+            "name": "tasad121",
+            "color": {
+                "stroke": "#FF0000",
+                "fill": "#0000FF"
+            },
+            "role": "student",
+            "password": "pass",
+            "language": "fr",
+            "timestamp": 1497380184297,
+            "private_journal": "59403558d9f05af46bc2f415",
+            "shared_journal": "58c8ac3a28a2aa0153f58e0d"
+        }
+    ],
+    "offset": 10,
+    "limit": 2,
+    "total": 24,
+    "sort": "name(asc)",
+    "links": {
+        "prev_page": "/api/v1/users?offset=8&limit=2",
+        "next_page": "/api/v1/users?offset=12&limit=2"
+    }
+}
+```
  
 Next steps would be complete all the modification for **journal** APIs and then finally, work on the documentation. Stay tuned for more updates.
