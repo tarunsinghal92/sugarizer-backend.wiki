@@ -1,6 +1,6 @@
-It has been 2 weeks since the coding phase has started and our focus is mainly on the upgradation of Server APIs. The first challenge was to implement the authentication mechanism in order to make the API more secure. After doing some research and some discussion with my mentor, Lionel, we will be finally implementing **token-based authentication**. More details can be found on the [blog](http://thejackalofjavascript.com/architecting-a-restful-node-js-app/)).
+It has been 2 weeks since the coding phase has started and our focus has been mainly on the upgradation of the Server APIs. The first challenge was to implement the authentication mechanism in order to make the API more secure. After doing some research and some discussion with my mentor, we have finalized and implemented **token-based authentication**. More details can be found on the [blog](http://thejackalofjavascript.com/architecting-a-restful-node-js-app/)).
 
-There was a major upgrade in the way unit test cases were defined. Earlier, we used to call the routes internally using the fake response to validate the backend logic. But now we are following a much flexible method to test API using **Mocha and Chai**. Chai is an assertion library for node and it helps us write test cases in beautiful and more realistic manner. Following are some code snippets just to point out the difference it has made.
+There was a major upgrade in the way unit test cases were defined. Earlier, we used to call the routes internally using the fake response to test the backend logic. But now we are following a much flexible method to test API using **Mocha and Chai**. Chai is an assertion library for node and it helps us write test cases in a beautiful and more realistic manner using actual API requests. Following are some code snippets just to show the difference.
  
 ```js
 // BEFORE
@@ -55,7 +55,7 @@ it('it should return all fields', (done) => {
 });
 ```
 
-The most important update in the API was the introduction of pagination to limit large results. Following screenshot gives a glimpse of the response with pagination.![](https://i.imgur.com/00tvW6Q.png)
+The most important update in the API was the introduction of **pagination** to limit large results. Following screenshot gives us a glimpse of the response with pagination.![](https://i.imgur.com/00tvW6Q.png)
 
  
-Next steps would be complete all the modification for journal APIs and then finally, work on the documentation. Stay tuned for more updates.
+Next steps would be complete all the modification for **journal** APIs and then finally, work on the documentation. Stay tuned for more updates.
