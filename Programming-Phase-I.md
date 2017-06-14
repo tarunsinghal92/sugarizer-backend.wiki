@@ -55,7 +55,7 @@ it('it should return all fields', (done) => {
 });
 ```
 
-The most important update in the API was the introduction of pagination to limit large results. Following screenshot gives a glimpse of the response with pagination.![](https://ibb.co/gCgYCk)
+The most important update in the API was the introduction of pagination to limit large results. Following screenshot gives a glimpse of the response with pagination.![](https://i.imgur.com/00tvW6Q.png)
 
  
-Next steps for us would be complete the modification for journal API and finally, work on the documentation. Stay tuned for more updates.
+Next steps would be complete all the modification for journal APIs and then finally, work on the documentation. Stay tuned for more updates.
