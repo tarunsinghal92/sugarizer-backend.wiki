@@ -2,7 +2,7 @@ It has been 2 weeks since the coding phase has started and our focus is mainly o
 
 There was a major upgrade in the way unit test cases were defined. Earlier, we used to call the routes internally using the fake response to validate the backend logic. But now we are following a much flexible method to test API using Mocha and Chai. Chai is an assertion library for node and it helps us write test cases in beautiful and more realistic manner. Following are some code snippets just to point out the difference it has made.
 
- 
+ ```js
     // BEFORE
     var res = {send: function(value) {
       this.value = value;
@@ -54,7 +54,7 @@ There was a major upgrade in the way unit test cases were defined. Earlier, we u
         });
     });
 
-
+```
 
 write about pagination
 
