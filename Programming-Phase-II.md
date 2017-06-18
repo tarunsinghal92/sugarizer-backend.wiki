@@ -129,7 +129,7 @@ Similarly, `[GET] /api/v1/journal?type=shared` will result in
                "fill":"#FF2B34"
             }
          },
-         "text": "content of the entry"
+         "text": "content of the entry",
          "objectId":"4837240f-bf78-4d22-b936-3db96880f0a0"
       } 
    ],
