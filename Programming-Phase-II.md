@@ -31,13 +31,56 @@ app.delete("/api/v1/journal/:jid", journal.removeInJournal);
 
 We will talk about few important changes in the following section of the blog.
 
-`[GET] /api/v1/journal?type=private` will result in
+`[GET] /api/v1/journal` will result in
 
 ```json
 [
+    {
+        "_id": "5946d4fc9f0e36686c50a548",
+        "shared": true
+    },
     {
         "_id": "5946ecbc11e5015e72953751",
         "shared": false
     }
 ]
 ```
+
+Similarly, `[GET] /api/v1/journal?type=shared` will result in
+
+```json
+[
+    {
+        "_id": "5946ecbc11e5015e72953751",
+        "shared": true
+    }
+]
+```
+
+`[GET] /api/v1/journal/5946ecbc11e5015e72953751` will result in entries in this format. Filters, sorting and field limiting can be applied subsequently to get more desired results.
+
+```json
+{
+    "entries": [],
+    "offset": 0,
+    "limit": 10,
+    "total": 0,
+    "links": {}
+}
+```
+
+`[GET] /api/v1/journal/5946ecbc11e5015e72953751?sort=-timestamp&fields=text,metadata&aid=org.france.PaintActivity`
+
+```json
+{
+    "entries": [],
+    "offset": 0,
+    "limit": 10,
+    "total": 0,
+    "links": {}
+}
+```
+
+More details will be available about each route probably by next week when we are done with the documentation of the API.
+
+Stay Tuned!
