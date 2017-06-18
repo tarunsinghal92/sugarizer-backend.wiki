@@ -61,11 +61,50 @@ Similarly, `[GET] /api/v1/journal?type=shared` will result in
 
 ```json
 {
-    "entries": [],
-    "offset": 0,
-    "limit": 10,
-    "total": 0,
-    "links": {}
+   "entries":[
+      {
+         "metadata":{
+            "title":"Read me !",
+            "title_set_by_user":"0",
+            "activity":"org.france.PaintActivity",
+            "activity_id":"caa97e48-d33c-470a-99e9-495ff02afe01",
+            "creation_time":​1423341000747,
+            "timestamp":​1423341066909,
+            "file_size":​0,
+            "user_id":"536dd30aadcd557f2a9d648b",
+            "buddy_name":"Sugarizer server",
+            "buddy_color":{
+               "stroke":"#005FE4",
+               "fill":"#FF2B34"
+            }
+         },
+         "objectId":"4837240f-bf78-4d22-b936-3db96880f0a0"
+      },
+      {
+         "metadata":{
+            "title":"Physics JS Activity",
+            "title_set_by_user":"0",
+            "activity":"org.olpg-france.physicsjs",
+            "activity_id":"43708a15-f48e-49b1-85ef-da4c1419b364",
+            "creation_time":​1436003632237,
+            "timestamp":​1436025389565,
+            "file_size":​0,
+            "user_id":"536dd30aadcd557f2a9d648b",
+            "buddy_name":"Lionel",
+            "buddy_color":{
+               "stroke":"#00A0FF",
+               "fill":"#F8E800"
+            }
+         },
+         "objectId":"2acbcd69-aa14-4273-8a9f-47642b41ad9d"
+      }
+   ],
+   "offset":0,
+   "limit":10,
+   "total":2,
+   "links":{
+
+   }
 }
 ```
 
@@ -73,11 +112,32 @@ Similarly, `[GET] /api/v1/journal?type=shared` will result in
 
 ```json
 {
-    "entries": [],
-    "offset": 0,
-    "limit": 10,
-    "total": 0,
-    "links": {}
+   "entries":[
+      {
+         "metadata":{
+            "title":"Read me !",
+            "title_set_by_user":"0",
+            "activity":"org.france.PaintActivity",
+            "activity_id":"caa97e48-d33c-470a-99e9-495ff02afe01",
+            "creation_time":​1423341000747,
+            "timestamp":​1423341066909,
+            "file_size":​0,
+            "user_id":"536dd30aadcd557f2a9d648b",
+            "buddy_name":"Sugarizer server",
+            "buddy_color":{
+               "stroke":"#005FE4",
+               "fill":"#FF2B34"
+            }
+         },
+         "objectId":"4837240f-bf78-4d22-b936-3db96880f0a0"
+      } 
+   ],
+   "offset":0,
+   "limit":10,
+   "total":1,
+   "links":{
+
+   }
 }
 ```
 
