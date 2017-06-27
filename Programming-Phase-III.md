@@ -29,7 +29,7 @@ Apart from the documentation, one of the bugs has confused me a lot and has yet 
 
 ``` Uncaught Error: Can't set headers after they are sent.```
 
-To fix it, a hack was added in the middleware to prevent multiple header requests.
+To fix it, a hack was added in the middleware to prevent multiple header requests. ([Source](https://github.com/expressjs/timeout/issues/17))
 
 ```js
 // header's fix
