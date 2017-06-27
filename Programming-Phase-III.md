@@ -29,7 +29,20 @@ Apart from the documentation, one of the bugs has confused me a lot and has yet 
 
 ``` Uncaught Error: Can't set headers after they are sent.```
 
-Will update on the progress of this bug in a couple of days.
+To fix it, a hack was added in the middleware to prevent multiple header requests.
 
-Stay Tuned!
+```js
+// header's fix
+app.use(function(req, res, next) {
+  var _send = res.send;
+  var sent = false;
+  res.send = function(data) {
+    if (sent) return;
+    _send.bind(res)(data);
+    sent = true;
+  };
+  next();
+});
+```
+Next week focus would be on creating mockups for the Sugarizer Dashboard. Stay Tuned for more updates!
 
