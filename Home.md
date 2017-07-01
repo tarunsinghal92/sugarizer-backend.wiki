@@ -7,3 +7,4 @@
 3. [Programming Phase - I](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-I)
 4. [Programming Phase - II](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-II)
 5. [Programming Phase - III](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-III)
+6. [Programming Phase - IV](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-IV)
