@@ -8,5 +8,7 @@ Dashboard code is implemented inside the sugarizer-server repository and EJS tem
 
 Finally, the tentative screens for dashboard can be viewed using the following [link](https://sketch.cloud/s/Awrr)
 
+![](https://preview.ibb.co/buYhza/Screen_Shot_2017_07_12_at_10_57_29_AM.png)
+
 Stay Tuned for more updates!
  
