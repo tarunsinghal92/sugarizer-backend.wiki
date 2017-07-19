@@ -29,6 +29,8 @@ console.log("Sugarizer Server is listening on port " + ini.web.port + "...");
 module.exports = app;
 ``` 
 
-write about single node process
-2. journal module
-3. locale implementation
+The last thing we would like to talk about is journal module. Though I haven't completed it fully as I was facing some issues while launching a journal entry. The issue should be related to localstorage and its data structure but we still have to figure out the actual reason. Here is a snapshot for journal module in Spanish locale.
+
+![](https://preview.ibb.co/eFS3C5/Screen_Shot_2017_07_19_at_10_50_28_AM.png) 
+
+Stay tuned for more updates!
