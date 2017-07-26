@@ -11,12 +11,13 @@ We have 7 different data on the landing page of the dashboard. These are:
 
 Here is the screenshot of how the dashboard looks like.
 
-![](https://thumb.ibb.co/gxCMpk/Screen_Shot_2017_07_26_at_10_43_58_AM.png)
+![](https://preview.ibb.co/j2OSUk/Screen_Shot_2017_07_26_at_10_43_58_AM.png)
  
 Apart from that, few improvements were made to the overall dashboard. Some of them are icons for users' and journal entries', launching an activity from user's perspective, etc.
   
-!()[https://thumb.ibb.co/b1uZ9k/Screen_Shot_2017_07_26_at_10_44_14_AM.png]
-!()[https://thumb.ibb.co/gJ2Mpk/Screen_Shot_2017_07_26_at_10_44_06_AM.png]
+![](https://preview.ibb.co/m3mgpk/Screen_Shot_2017_07_26_at_10_44_14_AM.png)
+
+![](https://preview.ibb.co/eji5FQ/Screen_Shot_2017_07_26_at_10_44_06_AM.png)
 
 Stay tuned for more updates!
-
+ 
