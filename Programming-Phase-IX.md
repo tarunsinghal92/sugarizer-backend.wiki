@@ -13,9 +13,15 @@ Here is the list:
 
 We have successfully incorporated all the above-suggested changes and now we can navigate to the user's journal and journal entry directly from the dashboard. Isn't Cool! :)
 
-```new stat graph```
+```Stats Module```
 
-GSoC'17 is about to end and so does our project. 
+We have also added 2 graphs in stats module. Here is the screenshot of the same.
+
+![](https://preview.ibb.co/nR2gba/Screen_Shot_2017_08_12_at_1_59_01_PM.png)
+
+The first graph gives us the information about the user behavior of their location preference of launching an activity. The other one gives the information about the number times users have changed their language and name/color settings.
+
+GSoC'17 is about to end and so does our project. I am glad to see it working. 
 Stay tuned for more updates!
 
 
