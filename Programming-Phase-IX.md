@@ -21,7 +21,8 @@ We have also added 2 graphs in stats module. Here is the screenshot of the same.
 
 The first graph gives us the information about the user behavior of their location preference of launching an activity. The other one gives the information about the number times users have changed their language and name/color settings.
 
-GSoC'17 is about to end and so does our project. I am glad to see it working. 
+GSoC'17 is about to end and so does our project. I am glad to see the dashboard in action.
+ 
 Stay tuned for more updates!
 
 
