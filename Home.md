@@ -13,3 +13,4 @@
 9. [Programming Phase - VII](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-VII)
 10. [Programming Phase - VIII](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-VIII)
 11. [Programming Phase - IX](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Programming-Phase-IX)
+12. [Final Submission](https://github.com/tarunsinghal92/sugarizer-backend/wiki/Final-Submission)
