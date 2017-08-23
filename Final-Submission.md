@@ -81,7 +81,7 @@ The main aim was to create a dashboard with the above-defined features. It suppo
 
 ![](https://preview.ibb.co/mCSsu5/Screen_Shot_2017_08_22_at_10_30_19_PM.png)
 
-Following are the main links relevant to the project.
+# Relevant URLs
 
 #### Blog Url
 
