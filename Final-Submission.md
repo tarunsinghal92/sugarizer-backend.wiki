@@ -2,7 +2,7 @@
 As a part of GSOC'17, the sugarizer backend API so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. They look as follows:
 
 
-### ACTIVITIES ROUTES
+#### ACTIVITIES ROUTES
  
         [GET]  /api/v1/activities/org.olpcfrance.Abecedarium
         [GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon
@@ -16,7 +16,7 @@ As a part of GSOC'17, the sugarizer backend API so that it is according to REST 
         [GET]  /api/v1/activities?fields=id,name,icon&sort=-name
         [GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name
 
-### USERS ROUTES
+#### USERS ROUTES
 
         [POST]  /auth/login
         [POST]  /auth/signup
@@ -30,7 +30,7 @@ As a part of GSOC'17, the sugarizer backend API so that it is according to REST 
         [PUT]   /api/v1/adminusers/:uid
         [GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20
 
-### JOURNAL ROUTES
+#### JOURNAL ROUTES
 
         [GET]    api/v1/journal/shared
         [GET]    api/v1/journal/:jid
@@ -49,7 +49,7 @@ As a part of GSOC'17, the sugarizer backend API so that it is according to REST 
         [DELETE] api/v1/journal/:jid?oid=:oid
 
 
-### STATS ROUTES
+#### STATS ROUTES
 
         [GET]    api/v1/stats?user_id=592d4445cc8be9187abb284f
         [GET]    api/v1/stats?event_object=home_view
@@ -72,6 +72,8 @@ The dashboard supports multiple languages and currently has been defined for Eng
 ![](https://preview.ibb.co/dSMyWa/Screen_Shot_2017_08_04_at_7_35_40_PM.png)
 
 ![](https://preview.ibb.co/iLnGHF/Screen_Shot_2017_08_04_at_7_35_30_PM.png)
+
+MORE IMAGES
 
 Following are the main links to get more information about the project.
 
