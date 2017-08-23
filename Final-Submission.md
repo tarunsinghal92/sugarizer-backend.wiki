@@ -65,7 +65,7 @@ The goal of the project is to create the "Sugarizer Server Dashboard" for teache
 * Application: how many applications are available on the server, change application visibility from Client, update order and way to appear in the favourite view.
 * Graphic and request: display graphics and report on previous data.
 
-The dashboard supports multiple languages and currently has been defined for English, French, Spanish and Hindi and it further extended to support more languages. Following are the screenshots of the final version of the dashboard.
+The dashboard supports multiple languages and currently has been defined for English, French, Spanish and Hindi and it can be further extended to support more languages. Following are the screenshots of the final version of the dashboard.
 
 ![](https://preview.ibb.co/dT7GHF/Screen_Shot_2017_08_04_at_7_35_14_PM.png)
 
