@@ -64,15 +64,17 @@ screenshot
 
 Create a blog post or web page or public GitHub gist that describes the work you've done and links to the commits you've made and repositories you've worked on. If there is still work to be done on the project, include that too. You can also share highlights or challenging pieces.
 
+Blog Url
 
+[https://github.com/tarunsinghal92/sugarizer-backend/wiki/](https://github.com/tarunsinghal92/sugarizer-backend/wiki/)
 
-Github Repository where most of the work was committed
+Github Repository
 
-[Repo](https://github.com/llaske/sugarizer-server/)
+[https://github.com/llaske/sugarizer-server/](https://github.com/llaske/sugarizer-server/)
 
-Here is the Url for the commit history
+Commit History
 
-[Commit History](https://github.com/llaske/sugarizer-server/commits/master)
+[https://github.com/llaske/sugarizer-server/commits/master](https://github.com/llaske/sugarizer-server/commits/master)
 
 
 
