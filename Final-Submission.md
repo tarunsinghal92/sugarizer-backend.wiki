@@ -9,7 +9,7 @@ The goal of the project was to create the "Sugarizer Server Dashboard" for teach
 
 # API
 
-To implement the above functionalities, the sugarizer backend API was updated so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After few iterations, the routes look as follows:
+To implement the above functionalities, the sugarizer backend API was updated and the code base was restructured so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After few iterations, the routes look as follows:
 
 #### ACTIVITIES ROUTES
  
