@@ -1,1 +1,78 @@
-here
+
+As a part of GSOC'17, the sugarizer backend API so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. They look as follows:
+
+
+### ACTIVITIES ROUTES
+ 
+        [GET]  /api/v1/activities/org.olpcfrance.Abecedarium
+        [GET]  /api/v1/activities/org.olpcfrance.Abecedarium?fields=id,name,icon
+        [GET]  /api/v1/activities/
+        [GET]  /api/v1/activities?q=Abece
+        [GET]  /api/v1/activities?favorite=true
+        [GET]  /api/v1/activities?version=2
+        [GET]  /api/v1/activities?name=Gears
+        [GET]  /api/v1/activities?favorite=true&version=2 
+        [GET]  /api/v1/activities?fields=id,name,icon
+        [GET]  /api/v1/activities?fields=id,name,icon&sort=-name
+        [GET]  /api/v1/activities?fields=id,name,icon&favorite=true&sort=name
+
+### USERS ROUTES
+
+        [POST]  /auth/login
+        [POST]  /auth/signup
+        [GET]   /api/v1/users
+        [GET]   /api/v1/users/:uid
+        [POST]  /api/v1/users
+        [PUT]   /api/v1/users/:uid
+        [GET]   /api/v1/adminusers
+        [GET]   /api/v1/adminusers/:uid
+        [POST]  /api/v1/adminusers
+        [PUT]   /api/v1/adminusers/:uid
+        [GET]   /api/v1/users?q=tarun&language=fr&page=3&limit=20
+
+### JOURNAL ROUTES
+
+        [GET]    api/v1/journal/shared
+        [GET]    api/v1/journal/:jid
+        [GET]    api/v1/journal/:jid?fields=metadata,text
+        [GET]    api/v1/journal/:jid?aid=:aid
+        [GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text
+        [GET]    api/v1/journal/:jid?aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp
+        [GET]    api/v1/journal/:jid?uid=:uid
+        [GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text
+        [GET]    api/v1/journal/:jid?uid=:uid&fields=metadata,text&page=3&limit=20
+        [GET]    api/v1/journal/:jid?uid=:uid&aid=:aid&fields=metadata,text&page=3&limit=20&sort=-timestamp
+        [GET]    api/v1/journal/:jid?oid=:oid
+        [POST]   api/v1/journal/:jid
+        [GET]    api/v1/journal/:jid?oid=:oid
+        [PUT]    api/v1/journal/:jid?oid=:oid
+        [DELETE] api/v1/journal/:jid?oid=:oid
+
+
+### STATS ROUTES
+
+        [GET]    api/v1/stats?user_id=592d4445cc8be9187abb284f
+        [GET]    api/v1/stats?event_object=home_view
+        [GET]    api/v1/stats?user_id=592d4445cc8be9187abb284f&sort=-timestamp
+        [POST]    api/v1/stats/
+        [DELETE]    api/v1/stats/
+  
+
+write about dashboard features
+
+screenshot
+
+Create a blog post or web page or public GitHub gist that describes the work you've done and links to the commits you've made and repositories you've worked on. If there is still work to be done on the project, include that too. You can also share highlights or challenging pieces.
+
+
+
+Github Repository where most of the work was committed
+
+[Repo](https://github.com/llaske/sugarizer-server/)
+
+Here is the Url for the commit history
+
+[Commit History](https://github.com/llaske/sugarizer-server/commits/master)
+
+
+
