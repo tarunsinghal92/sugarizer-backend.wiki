@@ -54,13 +54,21 @@ As a part of GSOC'17, the sugarizer backend API so that it is according to REST 
         [GET]    api/v1/stats?user_id=592d4445cc8be9187abb284f
         [GET]    api/v1/stats?event_object=home_view
         [GET]    api/v1/stats?user_id=592d4445cc8be9187abb284f&sort=-timestamp
-        [POST]    api/v1/stats/
-        [DELETE]    api/v1/stats/
+        [POST]   api/v1/stats/
+        [DELETE] api/v1/stats/
   
 
-write about dashboard features
+The goal of the project is to create the "Sugarizer Server Dashboard" for teachers and deployment admin. This dashboard can be used to control and manage the work of learners and manage and analyze all activity on a Sugarizer Server.The final Sugarizer Dashboard have following features:
 
-screenshot
+• Users: how many users have been registered on the server, recent users, top users on the server, create/edit/remove a user.
+• Journal: how many Journals and how many entries in Journal on the server, last Journal, and last entries, edit a journal (see/update/remove) entries.
+• Application: how many applications are available on the server, change application visibility from Client, update order and way to appear in the favourite view.
+• Graphic and request: display graphics and report on previous data.
+
+The dashboard supports multiple languages and currently has been defined for English, French, Spanish and Hindi and it further extended to support more languages. Following are the screenshots of the final version of the dashboard.
+
+
+```screenshots
 
 Create a blog post or web page or public GitHub gist that describes the work you've done and links to the commits you've made and repositories you've worked on. If there is still work to be done on the project, include that too. You can also share highlights or challenging pieces.
 
