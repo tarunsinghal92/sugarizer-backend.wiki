@@ -79,7 +79,11 @@ Blog Url
 
 [https://github.com/tarunsinghal92/sugarizer-backend/wiki/](https://github.com/tarunsinghal92/sugarizer-backend/wiki/)
 
-Github Repository
+Forked Repository
+
+[https://github.com/tarunsinghal92/sugarizer-server/](https://github.com/tarunsinghal92/sugarizer-server/)
+
+Parent Github Repository
 
 [https://github.com/llaske/sugarizer-server/](https://github.com/llaske/sugarizer-server/)
 
