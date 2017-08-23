@@ -66,7 +66,7 @@ To implement the above functionalities, the sugarizer backend API was updated an
         [GET]    api/v1/stats?user_id=592d4445cc8be9187abb284f&sort=-timestamp
         [POST]   api/v1/stats/
         [DELETE] api/v1/stats/
-  
+
 # DASHBOARD
 
 The main aim was to create a dashboard with the above-defined features. It supports multiple languages and currently has been defined for English, French, Spanish and Hindi which it can be even extended further. Following are the screenshots of the final version of the dashboard.
