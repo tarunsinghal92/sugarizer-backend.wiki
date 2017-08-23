@@ -67,10 +67,13 @@ The goal of the project is to create the "Sugarizer Server Dashboard" for teache
 
 The dashboard supports multiple languages and currently has been defined for English, French, Spanish and Hindi and it further extended to support more languages. Following are the screenshots of the final version of the dashboard.
 
+![](https://preview.ibb.co/dT7GHF/Screen_Shot_2017_08_04_at_7_35_14_PM.png)
 
-```screenshots```
+![](https://preview.ibb.co/dSMyWa/Screen_Shot_2017_08_04_at_7_35_40_PM.png)
 
-Create a blog post or web page or public GitHub gist that describes the work you've done and links to the commits you've made and repositories you've worked on. If there is still work to be done on the project, include that too. You can also share highlights or challenging pieces.
+![](https://preview.ibb.co/iLnGHF/Screen_Shot_2017_08_04_at_7_35_30_PM.png)
+
+Following are the main links to get more information about the project.
 
 Blog Url
 
