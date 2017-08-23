@@ -83,19 +83,19 @@ The main aim was to create a dashboard with the above-defined features. It suppo
 
 Following are the main links relevant to the project.
 
-Blog Url
+#### Blog Url
 
 [https://github.com/tarunsinghal92/sugarizer-backend/wiki/](https://github.com/tarunsinghal92/sugarizer-backend/wiki/)
 
-Forked Repository
+#### Forked Repository
 
 [https://github.com/tarunsinghal92/sugarizer-server/](https://github.com/tarunsinghal92/sugarizer-server/)
 
-Parent Github Repository
+#### Parent Github Repository
 
 [https://github.com/llaske/sugarizer-server/](https://github.com/llaske/sugarizer-server/)
 
-Commit History
+#### Commit History
 
 [https://github.com/llaske/sugarizer-server/commits/master](https://github.com/llaske/sugarizer-server/commits/master)
 
