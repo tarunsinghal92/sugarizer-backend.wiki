@@ -1,6 +1,15 @@
+# Google Summer of Code 2017
 
-As a part of GSOC'17, the sugarizer backend API was updated so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After few iterations API routes as follows:
+The goal of the project was to create the "Sugarizer Server Dashboard" for teachers and deployment admin. This dashboard can be used to control and manage the work of learners and manage and analyze all activity on a Sugarizer Server.The final Sugarizer Dashboard have following features:
 
+* Users: how many users have been registered on the server, recent users, top users on the server, create/edit/remove a user.
+* Journal: how many Journals and how many entries in Journal on the server, last Journal, and last entries, edit a journal (see/update/remove) entries.
+* Application: how many applications are available on the server, change application visibility from Client, update order and way to appear in the favorite view.
+* Graphic and request: display graphics and report on previous data.
+
+# API
+
+To implement the above functionalities, the sugarizer backend API was updated so that it is according to REST API standards, and can deal a large amount of data with features like filtering and pagination. After few iterations, the routes look as follows:
 
 #### ACTIVITIES ROUTES
  
@@ -58,15 +67,9 @@ As a part of GSOC'17, the sugarizer backend API was updated so that it is accord
         [POST]   api/v1/stats/
         [DELETE] api/v1/stats/
   
+# DASHBOARD
 
-The goal of the project is to create the "Sugarizer Server Dashboard" for teachers and deployment admin. This dashboard can be used to control and manage the work of learners and manage and analyze all activity on a Sugarizer Server.The final Sugarizer Dashboard have following features:
-
-* Users: how many users have been registered on the server, recent users, top users on the server, create/edit/remove a user.
-* Journal: how many Journals and how many entries in Journal on the server, last Journal, and last entries, edit a journal (see/update/remove) entries.
-* Application: how many applications are available on the server, change application visibility from Client, update order and way to appear in the favourite view.
-* Graphic and request: display graphics and report on previous data.
-
-The dashboard supports multiple languages and currently has been defined for English, French, Spanish and Hindi and it can be further extended to support more languages. Following are the screenshots of the final version of the dashboard.
+The main aim was to create a dashboard with the above-defined features. It supports multiple languages and currently has been defined for English, French, Spanish and Hindi which it can be even extended further. Following are the screenshots of the final version of the dashboard.
 
 ![](https://preview.ibb.co/dT7GHF/Screen_Shot_2017_08_04_at_7_35_14_PM.png)
 
@@ -78,8 +81,7 @@ The dashboard supports multiple languages and currently has been defined for Eng
 
 ![](https://preview.ibb.co/mCSsu5/Screen_Shot_2017_08_22_at_10_30_19_PM.png)
 
-
-Following are the main links to know more about the project.
+Following are the main links relevant to the project.
 
 Blog Url
 
